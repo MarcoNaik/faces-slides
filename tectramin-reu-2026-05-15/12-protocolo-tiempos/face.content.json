@@ -1,0 +1,13 @@
+{
+  "blocks": {
+    "eyebrow": { "type": "text", "content": "Cómo nos coordinamos" },
+    "heading": { "type": "text", "content": "Tiempos de respuesta" },
+    "subheading": { "type": "text", "content": "Clasificación binaria, simple de aplicar" },
+    "blockLabel": { "type": "text", "content": "Bloquea avance" },
+    "blockTime": { "type": "text", "content": "< 24h" },
+    "blockDesc": { "type": "text", "content": "Bugs en producción, feedback de faena, confirmaciones de tareas críticas" },
+    "nonBlockLabel": { "type": "text", "content": "No bloquea" },
+    "nonBlockTime": { "type": "text", "content": "Reu semanal" },
+    "nonBlockDesc": { "type": "text", "content": "Solicitudes nuevas, mejoras, dudas de uso, ideas a discutir" }
+  }
+}

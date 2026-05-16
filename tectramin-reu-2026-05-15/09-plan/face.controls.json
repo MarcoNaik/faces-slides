@@ -1,0 +1,11 @@
+{
+  "controls": {
+    "gap": {
+      "type": "slider",
+      "min": 16,
+      "max": 48,
+      "step": 8,
+      "value": 24
+    }
+  }
+}

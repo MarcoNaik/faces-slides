@@ -1,0 +1,22 @@
+{
+  "blocks": {
+    "eyebrow": { "type": "text", "content": "Compromiso de cierre" },
+    "bigDate": { "type": "text", "content": "20 de julio de 2026" },
+    "sub": { "type": "text", "content": "Cinco módulos en producción con su jefe de módulo asignado" },
+    "nextStepsTitle": { "type": "text", "content": "Próximos pasos" },
+    "steps": {
+      "type": "table",
+      "columns": [
+        { "key": "label", "type": "text" }
+      ],
+      "rows": [
+        { "id": "s1", "label": "Confirmar este plan y orden de implementación con Rodrigo" },
+        { "id": "s2", "label": "Designar jefes de módulo restantes — Rutinas, Operación, Informes" },
+        { "id": "s3", "label": "Acordar día y hora de la reunión semanal de núcleo" },
+        { "id": "s4", "label": "Activar grupos de Teams por módulo y comunicar el protocolo al equipo Tectramin" }
+      ]
+    },
+    "closingNote": { "type": "text", "content": "Tectramin · Mayo 2026" },
+    "brandLabel": { "type": "text", "content": "Tectramin SGO" }
+  }
+}

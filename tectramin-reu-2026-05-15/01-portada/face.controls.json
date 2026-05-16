@@ -1,0 +1,9 @@
+{
+  "controls": {
+    "alignment": {
+      "type": "selector",
+      "options": ["Izquierda", "Centro"],
+      "value": "Izquierda"
+    }
+  }
+}

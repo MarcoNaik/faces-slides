@@ -1,0 +1,23 @@
+{
+  "blocks": {
+    "eyebrow": { "type": "text", "content": "Cronología" },
+    "heading": { "type": "text", "content": "Calendario · 9 semanas hasta cierre" },
+    "subheading": { "type": "text", "content": "De inicio CRM (25 may) a cierre total Informes (20 jul)" },
+    "nodes": {
+      "type": "table",
+      "columns": [
+        { "key": "date", "type": "text" },
+        { "key": "phase", "type": "text" },
+        { "key": "name", "type": "text" },
+        { "key": "icon", "type": "icon" }
+      ],
+      "rows": [
+        { "id": "n1", "date": "25 may", "phase": "Fase 1", "name": "CRM + OT", "icon": "users-round" },
+        { "id": "n2", "date": "12 jun", "phase": "Fase 3", "name": "Programación", "icon": "calendar-clock" },
+        { "id": "n3", "date": "24 jun", "phase": "Fase 2", "name": "Rutinas", "icon": "clipboard-list" },
+        { "id": "n4", "date": "30 jun", "phase": "Fase 4", "name": "Operación App", "icon": "smartphone" },
+        { "id": "n5", "date": "20 jul", "phase": "Fase 5", "name": "Informes", "icon": "bar-chart-3" }
+      ]
+    }
+  }
+}

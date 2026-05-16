@@ -1,0 +1,9 @@
+{
+  "controls": {
+    "emphasis": {
+      "type": "selector",
+      "options": ["Fecha", "Pasos", "Equilibrado"],
+      "value": "Equilibrado"
+    }
+  }
+}

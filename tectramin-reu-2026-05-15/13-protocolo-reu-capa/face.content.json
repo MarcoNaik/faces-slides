@@ -1,0 +1,15 @@
+{
+  "blocks": {
+    "eyebrow": { "type": "text", "content": "Cómo nos coordinamos" },
+    "heading": { "type": "text", "content": "Cadencia y formación" },
+    "subheading": { "type": "text", "content": "Sincronización grupal + onboarding por módulo" },
+    "weeklyTitle": { "type": "text", "content": "Reu semanal núcleo" },
+    "weeklyStat": { "type": "text", "content": "30 min" },
+    "weeklyMain": { "type": "text", "content": "Lunes tarde CL · Martes mañana AU" },
+    "weeklyAlt": { "type": "text", "content": "Alternativa: Miércoles CL · Jueves AU" },
+    "weeklyDesc": { "type": "text", "content": "Equipo núcleo se sincroniza una vez por semana sobre avances, bloqueos y prioridades" },
+    "trainingTitle": { "type": "text", "content": "Capacitación por módulo" },
+    "trainingStat": { "type": "text", "content": "1 video por módulo" },
+    "trainingDesc": { "type": "text", "content": "Al cierre de cada fase grabamos un video con el owner del módulo. El jefe de módulo lo propaga internamente al equipo Tectramin" }
+  }
+}

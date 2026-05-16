@@ -1,0 +1,16 @@
+{
+  "blocks": {
+    "eyebrow": {
+      "type": "text",
+      "content": "Tectramin SGO · Sistema de Gestión Operacional"
+    },
+    "title": {
+      "type": "text",
+      "content": "Reunión de estado"
+    },
+    "subtitle": {
+      "type": "text",
+      "content": "15 de mayo de 2026"
+    }
+  }
+}

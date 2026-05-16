@@ -1,0 +1,25 @@
+{
+  "blocks": {
+    "eyebrow": { "type": "text", "content": "Cómo nos coordinamos" },
+    "heading": { "type": "text", "content": "Un canal por módulo" },
+    "subheading": { "type": "text", "content": "Cada flujo de trabajo tiene su espacio dedicado en Teams" },
+    "colModuleTitle": { "type": "text", "content": "Módulo" },
+    "colOwnerTitle": { "type": "text", "content": "Owner Tectramin" },
+    "channels": {
+      "type": "table",
+      "columns": [
+        { "key": "name", "type": "text" },
+        { "key": "owner", "type": "text" }
+      ],
+      "rows": [
+        { "id": "ch1", "name": "CRM", "owner": "Jorge" },
+        { "id": "ch2", "name": "Rutinas", "owner": "Por designar" },
+        { "id": "ch3", "name": "Programación", "owner": "Laura + Diego" },
+        { "id": "ch4", "name": "Operación App", "owner": "Equipo terreno" },
+        { "id": "ch5", "name": "Informes", "owner": "Por designar" }
+      ]
+    },
+    "coreNoteLabel": { "type": "text", "content": "Equipo núcleo presente en todos los canales:" },
+    "coreNoteNames": { "type": "text", "content": "Gonzalo, Diego, Marco" }
+  }
+}

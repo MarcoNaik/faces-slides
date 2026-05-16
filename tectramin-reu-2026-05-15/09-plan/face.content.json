@@ -1,0 +1,25 @@
+{
+  "blocks": {
+    "eyebrow": { "type": "text", "content": "9 semanas · 5 fases · 1 cierre" },
+    "heading": { "type": "text", "content": "Plan de implementación" },
+    "subheading": { "type": "text", "content": "Cada módulo tiene un jefe de cliente que lo lleva al cierre" },
+    "phases": {
+      "type": "table",
+      "columns": [
+        { "key": "phase", "type": "text" },
+        { "key": "name", "type": "text" },
+        { "key": "owner", "type": "text" },
+        { "key": "date", "type": "text" },
+        { "key": "status", "type": "text" },
+        { "key": "icon", "type": "icon" }
+      ],
+      "rows": [
+        { "id": "p1", "phase": "Fase 1", "name": "CRM", "owner": "Jorge", "date": "25 may", "status": "arranca", "icon": "users-round" },
+        { "id": "p2", "phase": "Fase 2", "name": "Rutinas", "owner": "Por designar", "date": "24 jun", "status": "pendiente jefe", "icon": "clipboard-list" },
+        { "id": "p3", "phase": "Fase 3", "name": "Programación", "owner": "Laura + Diego", "date": "12 jun", "status": "en preparación", "icon": "calendar-clock" },
+        { "id": "p4", "phase": "Fase 4", "name": "Operación App", "owner": "Jefe de faena", "date": "30 jun", "status": "pendiente jefe", "icon": "smartphone" },
+        { "id": "p5", "phase": "Fase 5", "name": "Informes", "owner": "Por designar", "date": "20 jul", "status": "pendiente jefe", "icon": "bar-chart-3" }
+      ]
+    }
+  }
+}

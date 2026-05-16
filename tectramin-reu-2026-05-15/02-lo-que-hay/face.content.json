@@ -1,0 +1,26 @@
+{
+  "blocks": {
+    "eyebrow": {
+      "type": "text",
+      "content": "Estado actual"
+    },
+    "heading": {
+      "type": "text",
+      "content": "Lo que hay hoy"
+    },
+    "stats": {
+      "type": "table",
+      "columns": [
+        { "key": "value", "type": "text" },
+        { "key": "label", "type": "text" },
+        { "key": "hint", "type": "text" },
+        { "key": "icon", "type": "icon" }
+      ],
+      "rows": [
+        { "id": "s1", "value": "6", "label": "módulos en uso o listos", "hint": "Sueldos · Reporte Diario · EPP · Programación · Rutinas · Datos", "icon": "check-circle" },
+        { "id": "s2", "value": "1", "label": "en desarrollo", "hint": "CRM · arranca el 25 de mayo", "icon": "loader" },
+        { "id": "s3", "value": "1", "label": "por construir", "hint": "Constructor de reportes", "icon": "clock" }
+      ]
+    }
+  }
+}
